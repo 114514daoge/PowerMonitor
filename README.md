@@ -4,10 +4,19 @@
 
 > 一款面向 Windows 的原生桌面功耗监测工具：实时显示整机 / CPU / 显卡功耗与今日耗电，长期记录每日与每月用电趋势。**纯本地运行，无需联网，不依赖浏览器内核（无 WebView2）。**
 
-![主界面](screenshots/main-window.png)
+| 中文界面 · 晴空蓝 | English UI · 暗夜星河 (Midnight) |
+| --- | --- |
+| ![中文主界面](screenshots/main-window.png) | ![English Main Window](screenshots/main-window-en.png) |
+
+<p align="center">
+  <img src="screenshots/settings-themes.png" alt="6 套主题与语言设置面板" width="460"><br>
+  <sub>设置面板：内置 6 套液态玻璃主题与「中文 / English」切换</sub>
+</p>
 
 ## ✨ 功能特性
 
+- **中英双语界面（Chinese / English）**：顶栏 `EN / 中` 胶囊或「设置 → 语言」一键切换；主界面、设置、主题名称、趋势弹窗、托盘菜单与提示同步双语化，语言选择自动记忆。
+- **6 套液态玻璃主题**：内置晴空蓝、翡翠薄荷、暮光紫晶、落日琥珀、樱花粉、暗夜星河六套配色；板块玻璃色随背景配色自动派生，主题选择自动保存。
 - **实时功耗总览**：整机功耗大字显示，CPU / 显卡功率与占用率、今日峰值与平均功率、占今日峰值比例条。
 - **今日耗电统计**：实时累计今日耗电量（Wh / kWh），按 CPU / 显卡 / 平台三路拆分电量与占比，并显示今日开机时长。
 - **功率曲线**：近 60 秒 CPU、显卡、平台功率堆叠曲线与总功率走势。
@@ -29,9 +38,9 @@
 
 ## 📥 下载与使用
 
-前往 [Releases](../../releases) 页面下载最新版 `PowerMonitor-vX.Y.Z-win64.zip`。
+前往 [Releases](../../releases) 页面下载最新版 `PowerMonitor-vX.Y.Z-win64.zip`（当前最新：[v1.1.0](https://github.com/114514daoge/PowerMonitor/releases/tag/v1.1.0)，或[直接下载 v1.1.0 压缩包](https://github.com/114514daoge/PowerMonitor/releases/download/v1.1.0/PowerMonitor-v1.1.0-win64.zip)）。
 
-1. 将压缩包解压到任意目录（例如 `D:\PowerMonitor`）。
+1. **请先将整个压缩包解压到任意目录**（例如 `D:\PowerMonitor`），不要直接在压缩包预览窗口里运行 exe；保持 `icon.ico` 与 exe 在同一文件夹。
 2. 双击 `功耗监测台.exe` 即可运行——**便携版，无需安装**，不会复制文件到其他目录，也不会修改桌面快捷方式或图标缓存。
 3. **关于 SmartScreen 提示**：本软件未购买商业代码签名证书，首次打开时 Windows SmartScreen 可能提示「已保护你的电脑」，点击「更多信息」→「仍要运行」即可。
 4. 若杀毒软件进行启发式拦截，属 PyInstaller 单文件程序常见误报，可添加信任或核对发布页提供的 SHA-256 校验值。

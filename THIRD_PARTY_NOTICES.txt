@@ -1,0 +1,41 @@
+THIRD PARTY NOTICES / 第三方开源组件声明
+====================================================
+
+本程序（功耗监测台.exe）通过 PyInstaller 单文件方式封装，内部包含或调用了以下
+第三方开源组件。所有第三方组件均未修改其原始代码，仅按原样调用。
+
+1. LibreHardwareMonitorLib 0.9.6 及随附硬件访问依赖库
+--------------------------------------------------------
+- 组件: LibreHardwareMonitorLib.dll (版本 0.9.6, 文件版本 0.9.6.0,
+  ProductVersion 标识 0.9.6+3d331e3370efb858411f19511373eff65a218701)
+- 许可证: Mozilla Public License 2.0 (MPL-2.0)（全文见 LICENSES/MPL-2.0.txt）
+- 上游项目: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+- 源码获取 (MPL-2.0 源码提供义务):
+  与所分发二进制对应的完整源码可直接从以下地址获取（未修改任何源码文件）:
+  https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/3d331e3370efb858411f19511373eff65a218701
+  官方发布页:
+  https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases/tag/v0.9.6
+- 随 LibreHardwareMonitor 官方包附带的组件库（原样内嵌，各自遵循其上游许可证）:
+  Aga.Controls, BlackSharp.Core, DiskInfoToolkit, HidSharp, OxyPlot,
+  RAMSPDToolkit-NDD 以及 Microsoft .NET 基础类库 (MIT)。
+  各组件源码与许可信息见上述上游仓库及对应 NuGet 包页面。
+
+2. Qt 6 / PySide6 (Qt for Python)
+--------------------------------------------------------
+- 许可证: 本分发选用 GNU Lesser General Public License v3 (LGPL-3.0) 条款
+  （全文见 LICENSES/LGPL-3.0.txt；LGPL-3.0 援引的 GPL-3.0 全文见 LICENSES/GPL-3.0.txt）
+- 上游项目: https://www.qt.io/ 与 https://doc.qt.io/qtforpython/
+- 源码获取: https://code.qt.io/ 与 https://github.com/pyside/pyside-setup
+- 链接与替换说明: 程序通过 Qt 动态库（Qt6Core.dll / Qt6Gui.dll / Qt6Widgets.dll 等）动态链接。
+  由于采用 PyInstaller onefile 封装，程序启动时会将内嵌 DLL 释放至系统临时目录
+  (%TEMP%\_MEIxxxxxx) 运行；若需使用自行修改的 Qt 库替换，可在程序启动后将修改后的
+  同名 DLL 放入该释放目录，或解包替换后运行。本分发未修改 Qt / PySide6 源码。
+
+3. Python 3.13 运行时与 pythonnet / cffi
+--------------------------------------------------------
+- Python 运行时: PSF License（全文见 LICENSES/Python-PSF.txt）
+  源码: https://www.python.org/downloads/source/
+- pythonnet 与 cffi: MIT License（用于 LibreHardwareMonitor 硬件读取桥接）
+  源码: https://github.com/pythonnet/pythonnet 与 https://cffi.readthedocs.io/
+
+以上第三方组件的版权与许可证归各自项目所有。

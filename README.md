@@ -1,5 +1,7 @@
 # 功耗监测台 (PowerMonitor)
 
+**简体中文** | [English](README.en.md)
+
 > 一款面向 Windows 的原生桌面功耗监测工具：实时显示整机 / CPU / 显卡功耗与今日耗电，长期记录每日与每月用电趋势。**纯本地运行，无需联网，不依赖浏览器内核（无 WebView2）。**
 
 ![主界面](screenshots/main-window.png)

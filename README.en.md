@@ -1,6 +1,5 @@
 # PowerMonitor — English README
 
-The main [`README.md`](README.md) is now written in English by default.
+The main [`README.md`](README.md) is written in English.
 
-- **English**: [README.md](README.md)
-- **简体中文**: [README.zh-CN.md](README.zh-CN.md)
+For the Chinese translation, see [`README.zh-CN.md`](README.zh-CN.md).

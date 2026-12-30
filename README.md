@@ -1,6 +1,6 @@
 # PowerMonitor
 
-**English** | [简体中文](README.zh-CN.md)
+**English** | [Chinese](README.zh-CN.md)
 
 > A native Windows desktop power monitor: real-time system / CPU / GPU power draw and today's energy consumption, with long-term daily and monthly usage trends. **Bilingual English & Chinese UI, six liquid-glass themes. Runs 100% locally offline—no network access needed and no browser engine dependency (no WebView2).**
 
@@ -15,7 +15,7 @@
 
 ## ✨ Features
 
-- **Bilingual UI (English / Chinese)**: v1.2.0+ opens in English by default on first launch. Switch anytime with the `中` / `EN` pill on the top bar (left of Settings) or via **Settings → Language**. Dashboard, settings, theme names, trend popups, and the system tray menu are all bilingual. Your language choice is saved and remembered across restarts.
+- **Bilingual UI (English / Chinese)**: v1.2.0+ opens in English by default on first launch. Switch anytime with the language pill on the top bar (left of Settings) or via **Settings → Language**. Dashboard, settings, theme names, trend popups, and the system tray menu are all bilingual. Your language choice is saved and remembered across restarts.
 - **6 Liquid-Glass Themes**: Sky Blue, Mint Emerald, Amethyst, Amber Sunset, Sakura, and Midnight. Card glass colors are derived directly from each theme's background palette, and your theme choice is saved automatically.
 - **Real-time power overview**: large system wattage readout, CPU / GPU power and utilization, today's peak and average power, plus a share-of-peak bar.
 - **Today's energy tracking**: live cumulative energy consumption (Wh / kWh) split into CPU / GPU / platform channels with per-channel percentages, alongside today's uptime.
@@ -42,7 +42,7 @@ Get the latest release from the [Releases](../../releases) page (currently **[v1
 
 1. **Extract the entire archive first** to any folder (for example, `D:\PowerMonitor`). Do not run the executable from inside the ZIP preview window, and keep `icon.ico` in the same folder as `PowerMonitor.exe`.
 2. Double-click `PowerMonitor.exe` to run it. It is **fully portable** and runs with standard user privileges (no installation or administrator rights needed).
-   - The interface opens in **English** on first launch. Click **`中`** on the top bar (or **Settings → Language → 中文**) to switch to Chinese—your choice is remembered.
+   - The interface opens in **English** on first launch. Use the language button on the top bar (left of Settings) or open **Settings → Language** and select Chinese—your choice is remembered.
    - *Archives prior to v1.2.0 used a localized Chinese executable filename; see the release notes on each tag for details.*
 3. **About Windows SmartScreen**: the executable is not signed with a commercial code-signing certificate. On first launch, Windows SmartScreen may show "Windows protected your PC"—click **More info** → **Run anyway** to proceed.
 4. **Checksum verification**: compare the SHA-256 checksum on the release page (or `SHA256SUMS.txt`) against the downloaded ZIP in PowerShell:
@@ -63,7 +63,7 @@ Get the latest release from the [Releases](../../releases) page (currently **[v1
   - `data\history.db`: historical samples and daily summaries (SQLite)
   - `config.json`: UI preferences (language, theme, platform power baseline, auto-calibration toggle, etc.)
 - **How to completely uninstall**:
-  1. Disable **Start on boot** in Settings if enabled, then right-click the system tray icon and select **Exit** (`退出` in Chinese mode). (You can also disable `PowerMonitor` under **Startup apps** in Task Manager.)
+  1. Disable **Start on boot** in Settings if enabled, then right-click the system tray icon and select **Exit** . (You can also disable `PowerMonitor` under **Startup apps** in Task Manager.)
   2. Delete the extracted program folder.
   3. To erase historical energy records as well, delete the `%LOCALAPPDATA%\PowerMonitor` folder.
 

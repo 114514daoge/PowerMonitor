@@ -69,7 +69,7 @@ Get the latest release from the [Releases](../../releases) page (currently **[v1
 
 ## ⚠️ Accuracy Notes & Disclaimer
 
-- "System power" is calculated as **CPU power + GPU power + platform power baseline**. CPU and GPU readings come directly from hardware interfaces on most systems; **platform power** (motherboard, RAM, storage, fans, and other components without exposed power sensors) is estimated from a configurable baseline that you can adjust in Settings.
+- "System power" is calculated as **CPU power + GPU power + platform power baseline**. CPU and GPU readings come directly from hardware interfaces on most systems; **platform power** (motherboard, RAM, storage, fans, and other components without exposed power sensors) is estimated from a configurable baseline (default 30 W) that you can adjust in Settings.
 - Readings depend on how much hardware vendors expose via their interfaces, driver status, and sensor accuracy. The app is intended for everyday power trend observation and energy estimation, and **is not a substitute for a wall-plug power meter**.
 - This software is provided "as is". The author assumes no liability for any direct or indirect damages arising from its use (including decisions based on measurement inaccuracies).
 
